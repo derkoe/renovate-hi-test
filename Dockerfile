@@ -1,3 +1,3 @@
-FROM registry.access.redhat.com/hi/openjdk:25@sha256:f02dd3d38e16c7b3399302dfd678881cb5ec64dc4215bc22661fd5de578b1ac1
+FROM registry.access.redhat.com/hi/openjdk:25@sha256:a2072a10fde3409626359aa8f0de23730486a649be50a4496e723f788b0d121b
 
 CMD ["java", "-version"]
